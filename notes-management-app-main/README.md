@@ -1,6 +1,5 @@
 # ElevateNotes - Notes Management System
 
-ElevateNotes is a modern, responsive, and visually stunning Full-Stack Notes Management System. Built using **React + Vite** and **Tailwind CSS** for the frontend, and **Node.js + Express + MongoDB** for the backend.
 
 ---
 
